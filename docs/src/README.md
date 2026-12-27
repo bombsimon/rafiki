@@ -1,7 +1,7 @@
 # Introduction
 
 <p align="center">
-  <img src="./assets/monkey-c-rs-logo.svg" alt="monkey-c-rs" width="400"/>
+  <img src="./assets/rafiki.svg" alt="rafiki" width="400"/>
 </p>
 
 `monkey-c-rs` is a set of developer tools for [Monkey C], the language used to
@@ -36,6 +36,12 @@ still change between versions, so pin the version you install. See
 Bug reports and ideas are welcome, whether it's a formatting choice you
 disagree with, a lint rule you'd like or something that doesn't work. Please
 open an [issue] on GitHub.
+
+## Disclaimer
+
+This is an independent project, not affiliated with or endorsed by Garmin.
+Garmin, Connect IQ and Monkey C are trademarks of Garmin Ltd. or its
+subsidiaries.
 
 [Garmin]: https://www.garmin.com/
 [Monkey C]: https://developer.garmin.com/connect-iq/monkey-c/

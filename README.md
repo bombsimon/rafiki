@@ -1,7 +1,5 @@
-# `monkey-c-rs`
-
 <p align="center">
-  <img src="./docs/src/assets/monkey-c-rs-logo.svg" alt="monkey-c-rs" width="400"/>
+  <img src="./docs/src/assets/rafiki.svg" alt="rafiki" width="400"/>
 </p>
 
 <p align="center">
@@ -86,6 +84,10 @@ developer experience for Garmin Connect IQ development.
 ## License
 
 This repository is licensed under the [MIT License][license].
+
+This is an independent project, not affiliated with or endorsed by Garmin.
+Garmin, Connect IQ and Monkey C are trademarks of Garmin Ltd. or its
+subsidiaries.
 
 [Configuration]: https://bombsimon.github.io/monkey-c-rs/configuration/
 [Monkey C]: https://developer.garmin.com/connect-iq/monkey-c/
