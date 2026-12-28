@@ -4,9 +4,9 @@
   <img src="./assets/rafiki.svg" alt="rafiki" width="400"/>
 </p>
 
-`monkey-c-rs` is a set of developer tools for [Monkey C], the language used to
-build apps for [Garmin] devices with the Connect IQ SDK. Everything ships as a
-single command line tool called `rafiki`:
+`rafiki` is a set of developer tools for [Monkey C], the language used to build
+apps for [Garmin] devices with the Connect IQ SDK. Everything ships as a single
+command line tool:
 
 - `rafiki fmt` formats your code.
 - `rafiki lint` finds common mistakes and can fix many of them for you.
@@ -85,7 +85,7 @@ subsidiaries.
 [Prettier]: https://prettier.io/
 [awesome-garmin]: https://github.com/bombsimon/awesome-garmin
 [garmin-monkeyc.nvim]: https://github.com/bombsimon/garmin-monkeyc.nvim
-[issue]: https://github.com/bombsimon/monkey-c-rs/issues/new
+[issue]: https://github.com/bombsimon/rafiki/issues/new
 [prettier-extension]: https://marketplace.visualstudio.com/items?itemName=markw65.prettier-extension-monkeyc
 [prettier-plugin-monkeyc]: https://github.com/markw65/prettier-plugin-monkeyc
 [rafiki-vscode]: https://github.com/bombsimon/rafiki-vscode

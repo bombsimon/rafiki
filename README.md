@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/bombsimon/monkey-c-rs/actions/workflows/ci.yml">
-    <img src="https://github.com/bombsimon/monkey-c-rs/actions/workflows/ci.yml/badge.svg" alt="Build status" />
+  <a href="https://github.com/bombsimon/rafiki/actions/workflows/ci.yml">
+    <img src="https://github.com/bombsimon/rafiki/actions/workflows/ci.yml/badge.svg" alt="Build status" />
   </a>
-  <a href="https://bombsimon.github.io/monkey-c-rs">
-    <img src="https://github.com/bombsimon/monkey-c-rs/actions/workflows/docs.yml/badge.svg" alt="Docs status" />
+  <a href="https://bombsimon.github.io/rafiki">
+    <img src="https://github.com/bombsimon/rafiki/actions/workflows/docs.yml/badge.svg" alt="Docs status" />
   </a>
 </p>
 
@@ -35,19 +35,19 @@ brew install bombsimon/tap/rafiki
 With the install script on macOS and Linux:
 
 ```sh
-curl -LsSf https://github.com/bombsimon/monkey-c-rs/releases/latest/download/rafiki-installer.sh | sh
+curl -LsSf https://github.com/bombsimon/rafiki/releases/latest/download/rafiki-installer.sh | sh
 ```
 
 With the install script on Windows:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -c "irm https://github.com/bombsimon/monkey-c-rs/releases/latest/download/rafiki-installer.ps1 | iex"
+powershell -ExecutionPolicy Bypass -c "irm https://github.com/bombsimon/rafiki/releases/latest/download/rafiki-installer.ps1 | iex"
 ```
 
 Archives for each platform are on the [releases] page. To build from source:
 
 ```sh
-cargo install --git https://github.com/bombsimon/monkey-c-rs rafiki --tag <version>
+cargo install --git https://github.com/bombsimon/rafiki rafiki --tag <version>
 ```
 
 In VS Code, install the extension from the [Visual Studio Marketplace] or
@@ -96,16 +96,16 @@ This is an independent project, not affiliated with or endorsed by Garmin.
 Garmin, Connect IQ and Monkey C are trademarks of Garmin Ltd. or its
 subsidiaries.
 
-[Configuration]: https://bombsimon.github.io/monkey-c-rs/configuration/
+[Configuration]: https://bombsimon.github.io/rafiki/configuration/
 [Monkey C]: https://developer.garmin.com/connect-iq/monkey-c/
 [Open VSX]: https://open-vsx.org/extension/ssawert/rafiki
 [Visual Studio Marketplace]: https://marketplace.visualstudio.com/items?itemName=ssawert.rafiki
 [awesome-garmin]: https://github.com/bombsimon/awesome-garmin
-[documentation]: https://bombsimon.github.io/monkey-c-rs
+[documentation]: https://bombsimon.github.io/rafiki
 [rafiki-vscode]: https://github.com/bombsimon/rafiki-vscode
-[releases]: https://github.com/bombsimon/monkey-c-rs/releases
+[releases]: https://github.com/bombsimon/rafiki/releases
 [garmin-monkeyc.nvim]: https://github.com/bombsimon/garmin-monkeyc.nvim
-[issue]: https://github.com/bombsimon/monkey-c-rs/issues/new
+[issue]: https://github.com/bombsimon/rafiki/issues/new
 [license]: LICENSE
 [tree-sitter-monkey-c]: https://github.com/bombsimon/tree-sitter-monkey-c
-[why it exists]: https://bombsimon.github.io/monkey-c-rs/#why-it-exists
+[why it exists]: https://bombsimon.github.io/rafiki/#why-it-exists

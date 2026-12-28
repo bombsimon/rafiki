@@ -15,20 +15,20 @@ brew install bombsimon/tap/rafiki
 Or with the install script, which puts the binary in `~/.cargo/bin`:
 
 ```sh
-curl -LsSf https://github.com/bombsimon/monkey-c-rs/releases/latest/download/rafiki-installer.sh | sh
+curl -LsSf https://github.com/bombsimon/rafiki/releases/latest/download/rafiki-installer.sh | sh
 ```
 
 On Windows, use the PowerShell script instead:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -c "irm https://github.com/bombsimon/monkey-c-rs/releases/latest/download/rafiki-installer.ps1 | iex"
+powershell -ExecutionPolicy Bypass -c "irm https://github.com/bombsimon/rafiki/releases/latest/download/rafiki-installer.ps1 | iex"
 ```
 
 Archives for every platform are also on the [releases] page. To build from
 source instead, use [Cargo]:
 
 ```sh
-cargo install --git https://github.com/bombsimon/monkey-c-rs rafiki --tag <version>
+cargo install --git https://github.com/bombsimon/rafiki rafiki --tag <version>
 ```
 
 Output and settings can still change between versions, so pin one wherever the
@@ -94,11 +94,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - run: curl -LsSf https://github.com/bombsimon/monkey-c-rs/releases/download/<version>/rafiki-installer.sh | sh
+      - run: curl -LsSf https://github.com/bombsimon/rafiki/releases/download/<version>/rafiki-installer.sh | sh
       - run: rafiki fmt --check
       - run: rafiki lint
 ```
 
 [Cargo]: https://doc.rust-lang.org/cargo/getting-started/installation.html
 [Homebrew]: https://brew.sh
-[releases]: https://github.com/bombsimon/monkey-c-rs/releases
+[releases]: https://github.com/bombsimon/rafiki/releases

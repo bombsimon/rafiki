@@ -1,5 +1,5 @@
 [book]
-title = "monkey-c-rs"
+title = "rafiki"
 description = "Documentation about the Monkey C toolbox written in Rust"
 authors = ["Simon Sawert"]
 language = "en"
@@ -11,10 +11,10 @@ smart-punctuation = true
 definition-lists = true
 admonitions = true
 mathjax-support = false
-git-repository-url = "https://github.com/bombsimon/monkey-c-rs"
+git-repository-url = "https://github.com/bombsimon/rafiki"
 git-repository-icon = "fab-github"
-edit-url-template = "https://github.com/bombsimon/monkey-c-rs/edit/main/docs/{path}"
-site-url = "/monkey-c-rs/"
+edit-url-template = "https://github.com/bombsimon/rafiki/edit/main/docs/{path}"
+site-url = "/rafiki/"
 sidebar-header-nav = true
 
 [output.html.fold]

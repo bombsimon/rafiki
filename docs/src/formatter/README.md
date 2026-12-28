@@ -238,7 +238,7 @@ whole is indented to match the code around it. A line indented less than the
 [numbers]: ../configuration/settings#formatnumbers
 [union-style]: ../configuration/settings#union-style
 [Wadler]: https://homepages.inf.ed.ac.uk/wadler/papers/prettier/prettier.pdf
-[issue]: https://github.com/bombsimon/monkey-c-rs/issues/new
+[issue]: https://github.com/bombsimon/rafiki/issues/new
 [linter]: ../linter
 [prettier]: https://github.com/markw65/prettier-plugin-monkeyc
 [ruff]: https://github.com/astral-sh/ruff

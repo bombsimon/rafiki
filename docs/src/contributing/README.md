@@ -56,7 +56,7 @@ CI does.
    table.
 
 [insta]: https://insta.rs/
-[issue]: https://github.com/bombsimon/monkey-c-rs/issues/new
-[justfile]: https://github.com/bombsimon/monkey-c-rs/blob/main/justfile
+[issue]: https://github.com/bombsimon/rafiki/issues/new
+[justfile]: https://github.com/bombsimon/rafiki/blob/main/justfile
 [lychee]: https://github.com/lycheeverse/lychee
 [mdBook]: https://rust-lang.github.io/mdBook/

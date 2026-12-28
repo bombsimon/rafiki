@@ -16,8 +16,8 @@ members = [
 edition = "2024"
 version = "0.4.2"
 license = "MIT"
-repository = "https://github.com/bombsimon/monkey-c-rs"
-homepage = "https://bombsimon.github.io/monkey-c-rs/"
+repository = "https://github.com/bombsimon/rafiki"
+homepage = "https://bombsimon.github.io/rafiki/"
 
 [workspace.dependencies]
 monkey-c-config = { path = "monkey-c-config", version = "0.4.2" }
