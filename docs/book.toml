@@ -17,4 +17,6 @@ edit-url-template = "https://github.com/bombsimon/monkey-c-rs/edit/main/docs/{pa
 site-url = "/monkey-c-rs/"
 sidebar-header-nav = true
 
-
+[output.html.fold]
+enable = true
+level = 1

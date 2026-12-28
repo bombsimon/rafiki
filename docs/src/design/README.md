@@ -3,6 +3,13 @@
 These are the ideas behind how the tools behave. When a choice isn't obvious,
 it usually comes back to one of them.
 
+## Built from the ground up
+
+Nothing here wraps a tool made for another language. The parser, the syntax tree
+and the code that lays out the result are all written for Monkey C. That's more
+work than building on something like Prettier or `clang-format`, but it gives
+full control from source to output, and one syntax tree that every tool shares.
+
 ## Close to zero configuration
 
 A formatter is most useful when nobody argues about its output. `rafiki` has a
@@ -51,9 +58,10 @@ in the terminal or in your editor.
 ## Fill the gaps in Garmin's tooling
 
 Garmin's own editor extension already handles code navigation, like going to a
-definition or finding references. The language server doesn't compete with it.
-It adds the missing pieces, formatting and linting, and is meant to run
-alongside Garmin's.
+definition or finding references. That's why the focus has been on the missing
+pieces, formatting and linting, and why `rafiki` is meant to run alongside
+Garmin's extension today. More language server features may come later, but they
+weren't the original goal.
 
 ## Inspired by ruff
 

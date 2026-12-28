@@ -12,8 +12,9 @@ protocol can use the formatter and linter while you work. It gives you:
   `rafiki: ignore` comment.
 
 The server is meant to run next to the language server that comes with the
-Connect IQ SDK, which handles code navigation like going to a definition. It
-doesn't try to replace it.
+Connect IQ SDK, which handles completion and code navigation like going to a
+definition. `rafiki` started with what was missing, so it doesn't have those
+features yet.
 
 ## Setting it up
 

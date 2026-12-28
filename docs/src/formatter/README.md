@@ -1,8 +1,9 @@
 # Formatter
 
-`rafiki fmt` formats Monkey C code, with close to nothing to configure. Run it
-with `--check` or `--diff` to see what would change without writing anything.
-If you're coming from [Prettier][prettier], see
+`rafiki fmt` formats Monkey C code. It needs no configuration, but there are
+[settings][settings] for the parts that come down to taste. Run it with
+`--check` or `--diff` to see what would change without writing anything. If
+you're coming from [Prettier][prettier], see
 [Differences from Prettier](prettier).
 
 > [!NOTE]

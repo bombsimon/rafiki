@@ -15,9 +15,16 @@ Developer tools for [Monkey C], the language used to build apps for Garmin
 devices. A formatter, a linter, a language server for your editor and test
 coverage, all in one command called `rafiki`.
 
+It's built from the ground up for Monkey C, with its own parser, and meant to run
+next to the tools in the Connect IQ SDK. See [why it exists] for how it compares
+to other tools like Prettier.
+
 Read the [documentation] to get started.
 
 ## Install
+
+Only test coverage needs the Connect IQ SDK. Everything else works without it,
+so it's easy to format and lint in CI.
 
 With Homebrew:
 
@@ -101,3 +108,4 @@ subsidiaries.
 [issue]: https://github.com/bombsimon/monkey-c-rs/issues/new
 [license]: LICENSE
 [tree-sitter-monkey-c]: https://github.com/bombsimon/tree-sitter-monkey-c
+[why it exists]: https://bombsimon.github.io/monkey-c-rs/#why-it-exists

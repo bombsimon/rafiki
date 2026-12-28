@@ -15,15 +15,52 @@ single command line tool called `rafiki`:
 
 ## Why it exists
 
-Monkey C has been around since 2014, but it still lacks the tooling most
-languages take for granted. The Connect IQ SDK comes with a compiler and an
-editor extension for code navigation, but there is no formatter or linter.
+Monkey C has been around since 2014, but there's no official formatter or
+linter. The Connect IQ SDK comes with a compiler with optional type checking,
+and a language server for code navigation. Those are closed source, so they
+can't be extended with what's missing.
 
-This project fills that gap. It starts from a full parser for the language and
-builds the tools on top of it, taking inspiration from [ruff] and [rustfmt].
-The tools are fast and work out of the box with sensible defaults, so there's
-little to configure. See [Design principles](design) for the reasoning behind
-them.
+This project is an attempt to build the missing tools natively and from the
+ground up. It has its own parser for the whole language, and the formatter,
+linter and language server all work on the same syntax tree. They're fast and
+work out of the box with sensible defaults, so there's little to configure. See
+[Design principles](design) for the reasoning behind them.
+
+[ruff] and [rustfmt] are big inspirations, among other tools. The lint rules
+pick up ideas from linters for many different languages.
+
+The SDK already has a language server with code navigation and completion, so
+that wasn't part of the original goal and isn't supported yet. For now, `rafiki`
+is meant to run [next to it](lsp).
+
+## Other formatters, linters and coverage tools
+
+There are many tools for Connect IQ development, like editor plugins and build
+scripts. These are the ones that overlap with what `rafiki` does:
+
+- [Prettier with its Monkey C plugin][prettier-plugin-monkeyc] is the
+  established formatter for Monkey C. It has an advanced parser of its own and
+  uses [Prettier] to lay out the code. The
+  [VS Code extension][prettier-extension] built around it also has an optimizer,
+  which works well together with `rafiki`. See
+  [Differences from Prettier](formatter/prettier) for how the formatting
+  compares.
+- [vscode-monkey-c] is a small syntax highlighting extension with experimental
+  formatting. It rewrites Monkey C to look like C#, runs `clang-format` and
+  rewrites the result back. The rewrites are text replacements that also apply
+  inside strings and comments, so formatting isn't guaranteed to keep the code
+  the same.
+
+## Related projects
+
+`rafiki` is one part of a wider goal to improve the developer experience for
+everyone building for Garmin devices. These projects share that goal:
+
+- [rafiki-vscode] is the VS Code extension for `rafiki`.
+- [garmin-monkeyc.nvim] is a Neovim port of Garmin's VS Code extension.
+- [tree-sitter-monkey-c] is a Tree-sitter grammar for Monkey C.
+- [awesome-garmin] is a list of apps and tools for Garmin devices, and the place
+  to look for other kinds of tools.
 
 ## Status
 
@@ -45,6 +82,14 @@ subsidiaries.
 
 [Garmin]: https://www.garmin.com/
 [Monkey C]: https://developer.garmin.com/connect-iq/monkey-c/
+[Prettier]: https://prettier.io/
+[awesome-garmin]: https://github.com/bombsimon/awesome-garmin
+[garmin-monkeyc.nvim]: https://github.com/bombsimon/garmin-monkeyc.nvim
 [issue]: https://github.com/bombsimon/monkey-c-rs/issues/new
+[prettier-extension]: https://marketplace.visualstudio.com/items?itemName=markw65.prettier-extension-monkeyc
+[prettier-plugin-monkeyc]: https://github.com/markw65/prettier-plugin-monkeyc
+[rafiki-vscode]: https://github.com/bombsimon/rafiki-vscode
 [ruff]: https://github.com/astral-sh/ruff
 [rustfmt]: https://github.com/rust-lang/rustfmt
+[tree-sitter-monkey-c]: https://github.com/bombsimon/tree-sitter-monkey-c
+[vscode-monkey-c]: https://github.com/ghisguth/vscode-monkey-c

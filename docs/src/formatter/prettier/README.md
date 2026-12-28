@@ -1,7 +1,7 @@
 # Differences from Prettier
 
-[Prettier with its Monkey C plugin][prettier-plugin-monkeyc] is the other
-formatter in use for Monkey C, so it's a natural point of comparison. `rafiki`
+[Prettier with its Monkey C plugin][prettier-plugin-monkeyc] is the established
+formatter for Monkey C, so it's a natural point of comparison. `rafiki`
 doesn't aim to reproduce it line for line, and it has no flags to emulate it.
 This page lists the differences currently known and why they exist. It isn't
 complete, and entries may change as either formatter evolves.

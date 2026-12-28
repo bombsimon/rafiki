@@ -2,6 +2,10 @@
 
 ## Install
 
+`rafiki` is a single binary. Only [test coverage](../coverage) needs the Connect
+IQ SDK, since it builds and runs your tests. Everything else works without it,
+so it's easy to format and lint in CI.
+
 Install `rafiki` with [Homebrew] on macOS and Linux:
 
 ```sh
