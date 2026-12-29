@@ -85,6 +85,8 @@ developer experience for Garmin Connect IQ development.
 
 - [rafiki-vscode] - Source code for VS Code plugin
 - [garmin-monkeyc.nvim] - A Neovim port of the VS Code Connect IQ plugin
+- [monkeyc-optimizer.nvim] - Optimized builds in Neovim, on top of
+  garmin-monkeyc.nvim
 - [tree-sitter-monkey-c] - Tree-sitter implementation for Monkey C
 - [awesome-garmin] - An awesome list of Garmin applications and tools for Garmin
 
@@ -107,5 +109,6 @@ subsidiaries.
 [garmin-monkeyc.nvim]: https://github.com/bombsimon/garmin-monkeyc.nvim
 [issue]: https://github.com/bombsimon/rafiki/issues/new
 [license]: LICENSE
+[monkeyc-optimizer.nvim]: https://github.com/bombsimon/monkeyc-optimizer.nvim
 [tree-sitter-monkey-c]: https://github.com/bombsimon/tree-sitter-monkey-c
 [why it exists]: https://bombsimon.github.io/rafiki/#why-it-exists

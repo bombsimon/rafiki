@@ -58,6 +58,8 @@ everyone building for Garmin devices. These projects share that goal:
 
 - [rafiki-vscode] is the VS Code extension for `rafiki`.
 - [garmin-monkeyc.nvim] is a Neovim port of Garmin's VS Code extension.
+- [monkeyc-optimizer.nvim] adds optimized builds to garmin-monkeyc.nvim, using
+  the optimizer from Prettier Monkey C.
 - [tree-sitter-monkey-c] is a Tree-sitter grammar for Monkey C.
 - [awesome-garmin] is a list of apps and tools for Garmin devices, and the place
   to look for other kinds of tools.
@@ -86,6 +88,7 @@ subsidiaries.
 [awesome-garmin]: https://github.com/bombsimon/awesome-garmin
 [garmin-monkeyc.nvim]: https://github.com/bombsimon/garmin-monkeyc.nvim
 [issue]: https://github.com/bombsimon/rafiki/issues/new
+[monkeyc-optimizer.nvim]: https://github.com/bombsimon/monkeyc-optimizer.nvim
 [prettier-extension]: https://marketplace.visualstudio.com/items?itemName=markw65.prettier-extension-monkeyc
 [prettier-plugin-monkeyc]: https://github.com/markw65/prettier-plugin-monkeyc
 [rafiki-vscode]: https://github.com/bombsimon/rafiki-vscode
