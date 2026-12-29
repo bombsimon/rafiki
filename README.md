@@ -19,6 +19,18 @@ It's built from the ground up for Monkey C, with its own parser, and meant to ru
 next to the tools in the Connect IQ SDK. See [why it exists] for how it compares
 to other tools like Prettier.
 
+<p align="center">
+  <img src="./docs/src/assets/benchmark.svg" alt="Bar chart: rafiki 48 ms, Prettier 637 ms" width="640"/>
+</p>
+
+<p align="center">
+  <sub>
+    <i>Checking the formatting of the 209 sample files in the Connect IQ SDK, about
+    13x faster than Prettier.</i>
+    <a href="https://bombsimon.github.io/rafiki/formatter/prettier#speed">How it was measured</a>
+  </sub>
+</p>
+
 Read the [documentation] to get started.
 
 ## Install

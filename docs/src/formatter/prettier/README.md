@@ -435,6 +435,35 @@ var a = 1;
 var b = 2;
 ```
 
+## Speed
+
+<p align="center">
+  <img src="../../assets/benchmark.svg" alt="Bar chart: rafiki 48 ms, Prettier 637 ms" width="640"/>
+</p>
+
+<p align="center">
+  <sub>
+    <i>Checking the formatting of the 209 sample files in the Connect IQ SDK, about
+    13x faster than Prettier.</i>
+  </sub>
+</p>
+
+`rafiki` is a native binary that formats files in parallel. Prettier has to
+start Node and load the plugin first, which is most of the time for a single
+file: 85 ms for one of 56 lines, where `rafiki` takes 6 ms.
+
+The times are means of 12 runs for the samples and 25 for the single file, with
+startup included. They were measured on an Apple M1 Pro in December 2026 with
+`rafiki` 0.4.4, Prettier 3.10.3, version 1.0.71 of the plugin and Node 26.7. Both
+used their default settings and only checked the files, without writing them:
+
+```sh
+rafiki fmt --no-config --check samples
+prettier --no-config --plugin @markw65/prettier-plugin-monkeyc --check "samples/**/*.mc"
+```
+
+The samples come with SDK 9.3.1, in its `samples` directory.
+
 [annotation-separator]: ../../configuration/settings#annotation-separator
 [column-alignment]: ..#column-alignment
 [filling-short-arrays]: ..#filling-short-arrays
