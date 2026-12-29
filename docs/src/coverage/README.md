@@ -31,8 +31,9 @@ in each file ran, along with the ones that didn't:
 TOTAL 3/5 functions executed (60%)
 ```
 
-The command fails when the build fails or a test fails. A failing test still
-prints the table, since the code did run.
+The command fails when the build fails, a test fails or the run ends before all
+tests are done, like when the simulator crashes. The table is still printed if
+any code did run.
 
 A few flags are useful here:
 
