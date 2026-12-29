@@ -42,9 +42,9 @@ scripts. These are the ones that overlap with what `rafiki` does:
   established formatter for Monkey C. It has an advanced parser of its own and
   uses [Prettier] to lay out the code. The
   [VS Code extension][prettier-extension] built around it also has an optimizer,
-  which works well together with `rafiki`. See
-  [Differences from Prettier](formatter/prettier) for how the formatting
-  compares.
+  its own type checking and code navigation, which work well together with
+  `rafiki`. See [Differences from Prettier](formatter/prettier) for how the
+  formatting compares.
 - [vscode-monkey-c] is a small syntax highlighting extension with experimental
   formatting. It rewrites Monkey C to look like C#, runs `clang-format` and
   rewrites the result back. The rewrites are text replacements that also apply
@@ -58,6 +58,8 @@ everyone building for Garmin devices. These projects share that goal:
 
 - [rafiki-vscode] is the VS Code extension for `rafiki`.
 - [garmin-monkeyc.nvim] is a Neovim port of Garmin's VS Code extension.
+- [monkeyc-optimizer.nvim] adds optimized builds to garmin-monkeyc.nvim, using
+  the optimizer from Prettier Monkey C.
 - [tree-sitter-monkey-c] is a Tree-sitter grammar for Monkey C.
 - [awesome-garmin] is a list of apps and tools for Garmin devices, and the place
   to look for other kinds of tools.
@@ -86,6 +88,7 @@ subsidiaries.
 [awesome-garmin]: https://github.com/bombsimon/awesome-garmin
 [garmin-monkeyc.nvim]: https://github.com/bombsimon/garmin-monkeyc.nvim
 [issue]: https://github.com/bombsimon/rafiki/issues/new
+[monkeyc-optimizer.nvim]: https://github.com/bombsimon/monkeyc-optimizer.nvim
 [prettier-extension]: https://marketplace.visualstudio.com/items?itemName=markw65.prettier-extension-monkeyc
 [prettier-plugin-monkeyc]: https://github.com/markw65/prettier-plugin-monkeyc
 [rafiki-vscode]: https://github.com/bombsimon/rafiki-vscode

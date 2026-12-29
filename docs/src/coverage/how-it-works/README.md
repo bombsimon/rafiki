@@ -15,8 +15,8 @@ the originals. It also writes:
   function runs.
 - `coverage-manifest.tsv`, which maps each number back to its file and function.
 - `coverage.jungle`, a copy of your `monkey.jungle` adjusted to build the
-  copies. It points at your real `manifest.xml` and adds the output directory
-  to the source paths.
+  copies. It points at your real `manifest.xml` and resources, and adds the
+  output directory to the source paths.
 
 The project root is the nearest directory with a `manifest.xml`, so the command
 works from anywhere in the project.
@@ -36,5 +36,3 @@ function, are ignored.
 ## Limitations
 
 - Coverage is per function, not per line or branch.
-- Resource paths in the jungle file are copied as they are, so a project with
-  relative `resourcePath` entries needs to adjust them by hand.
