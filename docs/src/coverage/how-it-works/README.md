@@ -36,3 +36,6 @@ function, are ignored.
 ## Limitations
 
 - Coverage is per function, not per line or branch.
+- A variable in the jungle file can't be the start of both a source path and a
+  resource path, like `$(SHARED)/source` and `$(SHARED)/resources`. Use one
+  variable for each instead.
