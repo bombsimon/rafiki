@@ -152,9 +152,9 @@ fn run_test(renderer: &Renderer, args: &CoverageTestArgs) -> io::Result<bool> {
     // verdict is monkeydo's own `PASSED (passed=1, failed=0, errors=0)` /
     // `FAILED (...)` summary line.
     let summary = test_summary(&stdout);
-    let failed = summary.is_some_and(summary_failed);
+    let passed = run_passed(summary);
 
-    if failed {
+    if !passed {
         // Something's wrong: show everything monkeydo printed to help debug —
         // `summary` is part of this, so it isn't also printed on its own.
         // Coverage is still meaningful here (the code did run), so this
@@ -162,6 +162,10 @@ fn run_test(renderer: &Renderer, args: &CoverageTestArgs) -> io::Result<bool> {
         println!();
         print_captured(&monkeydo_output);
         println!();
+
+        if summary.is_none() {
+            eprintln!("the test run ended without a summary, did the simulator crash?");
+        }
     } else if let Some(summary) = summary {
         // A clean run stays otherwise quiet, but the one-line verdict is
         // exactly what a CI log should show without digging further.
@@ -180,7 +184,7 @@ fn run_test(renderer: &Renderer, args: &CoverageTestArgs) -> io::Result<bool> {
 
     // A failing test is a finding, not a broken invocation — it is already
     // printed above, so the command only needs to report "not clean" here.
-    Ok(!failed)
+    Ok(passed)
 }
 
 /// Find monkeydo's own test-runner summary line, e.g. `PASSED (passed=1,
@@ -192,16 +196,20 @@ fn test_summary(stdout: &str) -> Option<&str> {
         .find(|line| line.starts_with("PASSED (") || line.starts_with("FAILED ("))
 }
 
-/// Whether a summary line found by [`test_summary`] reports any failed or
-/// errored test — the actual pass/fail verdict (see [`run_test`] for why
+/// Whether the test run finished without failures. No summary means it never finished.
+fn run_passed(summary: Option<&str>) -> bool {
+    summary.is_some_and(|summary| !summary_failed(summary))
+}
+
+/// Whether a summary line found by [`test_summary`] is anything but a clean
+/// pass — the actual pass/fail verdict (see [`run_test`] for why
 /// neither coverage hits nor the process exit status capture it).
 fn summary_failed(summary: &str) -> bool {
     let Some(counts) = summary
         .strip_prefix("PASSED (")
-        .or_else(|| summary.strip_prefix("FAILED ("))
         .and_then(|s| s.strip_suffix(')'))
     else {
-        return false;
+        return true;
     };
 
     let count = |field: &str| {
@@ -681,6 +689,21 @@ mod tests {
         assert!(summary_failed("FAILED (passed=0, failed=1, errors=0)"));
         assert!(summary_failed("FAILED (passed=0, failed=0, errors=1)"));
         assert!(!summary_failed("PASSED (passed=1, failed=0, errors=0)"));
+    }
+
+    #[test]
+    fn a_failed_or_truncated_summary_is_never_a_pass() {
+        assert!(summary_failed("FAILED (passed=0, failed=0, errors=0)"));
+        assert!(summary_failed("PASSED (passed=1, fai"));
+    }
+
+    #[test]
+    fn a_run_without_a_summary_is_not_a_pass() {
+        let crashed = "COVHIT 0\nExecuting test A.run...\n";
+        let finished = "COVHIT 0\nPASSED (passed=1, failed=0, errors=0)\n";
+
+        assert!(!run_passed(test_summary(crashed)));
+        assert!(run_passed(test_summary(finished)));
     }
 
     #[test]
