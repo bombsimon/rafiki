@@ -42,9 +42,9 @@ scripts. These are the ones that overlap with what `rafiki` does:
   established formatter for Monkey C. It has an advanced parser of its own and
   uses [Prettier] to lay out the code. The
   [VS Code extension][prettier-extension] built around it also has an optimizer,
-  which works well together with `rafiki`. See
-  [Differences from Prettier](formatter/prettier) for how the formatting
-  compares.
+  its own type checking and code navigation, which work well together with
+  `rafiki`. See [Differences from Prettier](formatter/prettier) for how the
+  formatting compares.
 - [vscode-monkey-c] is a small syntax highlighting extension with experimental
   formatting. It rewrites Monkey C to look like C#, runs `clang-format` and
   rewrites the result back. The rewrites are text replacements that also apply
