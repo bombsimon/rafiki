@@ -22,9 +22,10 @@ can't be extended with what's missing.
 
 This project is an attempt to build the missing tools natively and from the
 ground up. It has its own parser for the whole language, and the formatter,
-linter and language server all work on the same syntax tree. They're fast and
-work out of the box with sensible defaults, so there's little to configure. See
-[Design principles](design) for the reasoning behind them.
+linter and language server all work on the same syntax tree. They're
+[fast](formatter/prettier#speed) and work out of the box with sensible defaults,
+so there's little to configure. See [Design principles](design) for the
+reasoning behind them.
 
 [ruff] and [rustfmt] are big inspirations, among other tools. The lint rules
 pick up ideas from linters for many different languages.

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 136" role="img" aria-label="Time to check the formatting of the 209 Connect IQ SDK sample files: rafiki 48 ms, Prettier 637 ms">
+  <style>
+    text{font:15px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#1c1b29}
+    .tick{font-size:13px;fill:#5d5c68}
+    .grid{stroke:#d9d8de}
+    .bar{fill:#ff4a36}
+    .strong{font-weight:700}
+    @media (prefers-color-scheme:dark){text{fill:#f6f4ef}.tick{fill:#a9a8b3}.grid{stroke:#3a3946}}
+  </style>
+  <path class="grid" d="M120.5 8V104M280.5 8V104M440.5 8V104M600.5 8V104"/>
+  <path class="bar" d="M120 20h34.4a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4H120z"/>
+  <path class="bar" d="M120 68h505.6a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4H120z"/>
+  <text class="strong" x="108" y="36" text-anchor="end">rafiki</text>
+  <text x="108" y="84" text-anchor="end">Prettier</text>
+  <text class="strong" x="168" y="36">48 ms</text>
+  <text x="640" y="84">637 ms</text>
+  <text class="tick" x="120" y="126" text-anchor="middle">0 ms</text>
+  <text class="tick" x="280" y="126" text-anchor="middle">200 ms</text>
+  <text class="tick" x="440" y="126" text-anchor="middle">400 ms</text>
+  <text class="tick" x="600" y="126" text-anchor="middle">600 ms</text>
+</svg>
